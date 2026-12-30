@@ -3,12 +3,12 @@
 <div align="center">
 
 <a href="https://github.com/codewithpom">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1100&color=22D3EE&center=true&vCenter=true&width=720&lines=Full-stack+builder+from+India+%F0%9F%87%AE%F0%9F%87%B3;Shipping+TxtUtils+%E2%86%92+txtutils.net;OSS+contributor%3A+Sherlock+%C2%B7+kensaku;Paper-trade+first.+Go+live+only+when+the+data+says+so.;Ship+it.+Break+it.+Fix+it.+Ship+it+again." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1100&color=22D3EE&center=true&vCenter=true&width=720&lines=Full-stack+builder+from+India+%F0%9F%87%AE%F0%9F%87%B3;OSS+contributor%3A+Sherlock+%C2%B7+kensaku;Paper-trade+first.+Go+live+only+when+the+data+says+so.;Ship+it.+Break+it.+Fix+it.+Ship+it+again." alt="Typing animation" />
 </a>
 
 <br/>
 
-<a href="https://txtutils.net/"><img src="https://img.shields.io/badge/TxtUtils-txtutils.net-0e7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="TxtUtils" /></a>
+<a href="https://computer.hashnode.dev/who-is-padmashree-jha"><img src="https://img.shields.io/badge/Blog-Who_is_Padmashree_Jha%3F-0e7490?style=for-the-badge&logo=hashnode&logoColor=white" alt="Who is Padmashree Jha?" /></a>
 <a href="https://twitter.com/padmashreejha"><img src="https://img.shields.io/badge/X-@PadmashreeJha-0b0f1a?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://dev.to/codewithpom"><img src="https://img.shields.io/badge/dev.to-codewithpom-0a0a0a?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to" /></a>
 <a href="https://www.kaggle.com/padmashreejha"><img src="https://img.shields.io/badge/Kaggle-padmashreejha-20beff?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
@@ -23,6 +23,10 @@
 
 ---
 
+I'm **Padmashree Jha**, a developer from Muzaffarpur, Bihar, India. More about me: [Who is Padmashree Jha?](https://computer.hashnode.dev/who-is-padmashree-jha) · [Blog](https://computer.hashnode.dev) · [My open source contributions](https://computer.hashnode.dev/my-open-source-contributions)
+
+---
+
 ## `~/whoami`
 
 ```console
@@ -30,7 +34,6 @@ padmashree@earth:~$ whoami
 padmashree jha — full-stack builder, India
 
 padmashree@earth:~$ cat now.txt
-building   : TxtUtils (txtutils.net)  ← the side-hustle that became a product
 shipping   : Smriti · CSES-Better · ChessCode · NDPify
 researching: weather-market models, options-selling regimes, local-first search
 stack      : TypeScript · Next.js · React · Python · Rust (curious) · Firebase · Cloudflare
@@ -50,10 +53,9 @@ padmashree@earth:~$ ▌
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[TxtUtils](https://txtutils.net/)** | My product: a growing toolbox of text utilities, built as a side-hustle. | Next.js · React |
 | **[Smriti](https://github.com/codewithpom/smriti)** · [live](https://smriti-gallery.pages.dev) | Crowd-curated school photo archive that runs entirely on free tiers. Face matching *proposes*, students *confirm*. Firebase Auth + Firestore rules, Cloudflare Pages/KV. | Python · Firebase · Cloudflare |
-| **[CSES-Better](https://github.com/codewithpom/cses-better)** · [live](https://cses-better.vercel.app) | High-performance competitive-programming platform and judge for the CSES Problem Set: live submission sync, Monaco IDE, testbench, archive mirror. | TypeScript · Vercel |
-| **[ChessCode](https://github.com/codewithpom/chesscode)** | Pipeline that turns a PGN (with variations) into a narrated chess-commentary video. | Python |
+| **[CSES-Better](https://github.com/codewithpom/cses-better)** · [live](https://cses-better.vercel.app) · [write-up](https://computer.hashnode.dev/cses-better) | High-performance competitive-programming platform and judge for the CSES Problem Set: live submission sync, Monaco IDE, testbench, archive mirror. | TypeScript · Vercel |
+| **[ChessCode](https://github.com/codewithpom/chesscode)** · [write-up](https://computer.hashnode.dev/how-chesscode-makes-chess-videos) | Pipeline that turns a PGN (with variations) into a narrated chess-commentary video. | Python |
 | **NDPify** | iOS app, live on the App Store. | Swift |
 | **[Prabhananda Cup](https://prabhananda-cup-4th-edition.vercel.app)** | Live football-tournament site with realtime scores on Firebase Realtime DB. | TypeScript · Firebase |
 
